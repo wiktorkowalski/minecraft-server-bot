@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   review:
-    uses: wiktorkowalski/github-workflows/.github/workflows/claude-code-review.yml@feature/claude-review-quality
+    uses: wiktorkowalski/github-workflows/.github/workflows/claude-code-review.yml@master
     with:
       runner-labels: '["self-hosted", "homelab"]'
     secrets: inherit
