@@ -9,7 +9,7 @@ public static class McChatSanitizer
             return string.Empty;
         }
 
-        var line = raw.Replace('\r', ' ').Replace('\n', ' ').Trim().Trim('"', '\'', '`');
+        var line = raw.Trim().Trim('"', '\'', '`');
         if (line.Length > maxLen)
         {
             line = line[..maxLen];
