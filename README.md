@@ -34,3 +34,5 @@ LLM activates on `@mention` in the configured channel or via DM (admins only). D
 
 ## Deploy
 GitHub Actions workflow `build.yml` builds the image, pushes to GHCR, and deploys to the self-hosted homelab runner via docker-compose.
+
+The `claude.yml` workflow reviews every pull request with Claude.
